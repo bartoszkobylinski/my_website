@@ -4,38 +4,77 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bartosz Kobylinski</title>
+    <meta name="description" content="Bartosz Kobylinski builds open tools for Norwegian public text: lovspor, lovverk, politik.no and lovspor nano.">
     <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='favicon/apple-touch-icon.png') }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon/favicon-32x32.png') }}">
     <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='favicon/favicon-16x16.png') }}">
     <link rel="manifest" href="{{ url_for('static', filename='favicon/site.webmanifest') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/main_style.css', v='2026-05-08') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main_style.css', v='2026-11-30') }}">
 </head>
 <body>
 <main>
-    <h1>Bartosz Kobylinski</h1>
-    <p>Software developer working mostly with Python.</p>
-    <p>I build backend tools, data pipelines, automation scripts, API integrations, and practical LLM-assisted systems.</p>
+    <header class="intro">
+        <h1>Bartosz Kobylinski</h1>
+        <p class="lede">I&rsquo;m building a small independent lab for Norwegian public text: the law, the Storting, and the language models that read them.</p>
+        <p class="about">I&rsquo;m a Python developer. The work here is open data pipelines, search and retrieval, and LLM tooling that cites its sources instead of inventing them.</p>
+    </header>
 
-    <hr>
-    <h2>Public project</h2>
+    <section class="work" aria-labelledby="work-heading">
+        <h2 id="work-heading">Work</h2>
 
-    <h3>lovspor / lovverk</h3>
-    <p>An open project for working with Norwegian legal text, in two parts.</p>
-    <p><strong>lovspor</strong> is the engine &mdash; a Python pipeline that converts Norwegian legal open data into clean, structured Markdown.</p>
-    <p><strong>lovverk</strong> is the destination &mdash; a place where non-technical readers can browse and download those laws as ready-to-use Markdown, no scripting required.</p>
-    <p>The goal is to make legal text easier to search, version, inspect, and use in LLM-assisted workflows without losing document structure.</p>
-    <p class="meta">Built with Python</p>
-    <ul>
-        <li><a href="https://github.com/bartoszkobylinski/lovspor">github.com/bartoszkobylinski/lovspor</a></li>
-        <li><a href="https://github.com/bartoszkobylinski/lovverk">github.com/bartoszkobylinski/lovverk</a></li>
-    </ul>
+        <article class="project">
+            <p class="status status-live">Live</p>
+            <div class="project-body">
+                <h3>lovspor</h3>
+                <p>Tracks Norwegian law day by day. An open-source Python engine syncs close to 6,000 laws and central regulations from Lovdata&rsquo;s open data every day, keeps their version history, and serves them through an MCP server, so ChatGPT, Claude and other assistants quote the actual statute text instead of guessing section numbers.</p>
+                <ul class="links">
+                    <li><a href="https://lovspor.no">lovspor.no</a></li>
+                    <li><a href="https://github.com/bartoszkobylinski/lovspor">Source on GitHub</a></li>
+                </ul>
+            </div>
+        </article>
 
-    <hr>
-    <h2>Contact</h2>
-    <ul>
-        <li><a href="https://github.com/bartoszkobylinski">github.com/bartoszkobylinski</a></li>
-        <li><a href="https://linkedin.com/in/bartosz-kobylinski">linkedin.com/in/bartosz-kobylinski</a></li>
-    </ul>
+        <article class="project">
+            <p class="status status-live">Live</p>
+            <div class="project-body">
+                <h3>lovverk</h3>
+                <p>The corpus lovspor produces: every current law and central regulation as a Markdown file in Git, so each change in the law is a commit you can diff. Free to use under NLOD 2.0.</p>
+                <ul class="links">
+                    <li><a href="https://github.com/bartoszkobylinski/lovverk">Corpus on GitHub</a></li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="project">
+            <p class="status status-live">Live</p>
+            <div class="project-body">
+                <h3>politik.no</h3>
+                <p>Search what members of the Storting have said since 1998 and how they voted. About 430,000 speeches and 1,344 politicians, with a source for every quote. Built for journalists, researchers and anyone following Norwegian politics, in Norwegian and English.</p>
+                <ul class="links">
+                    <li><a href="https://politik.no">politik.no</a></li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="project">
+            <p class="status status-research">In research</p>
+            <div class="project-body">
+                <h3>lovspor nano</h3>
+                <p>Small language models trained from scratch on Norwegian statutes, on a single laptop. The question is which properties of the training data have effects you can measure and reproduce. First results soon.</p>
+            </div>
+        </article>
+    </section>
+
+    <footer class="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <ul class="links">
+            <li><a href="https://github.com/bartoszkobylinski">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/bartosz-kobylinski">LinkedIn</a></li>
+        </ul>
+    </footer>
 </main>
 </body>
 </html>
